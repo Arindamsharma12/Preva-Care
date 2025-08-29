@@ -118,7 +118,7 @@ export default function FeatureShowcase() {
       >
         <div className="container mx-auto px-4 w-full">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-            {/* --- Left Column: Text Content --- */}
+            {/* Left Column */}
             <div className="md:col-span-3 text-center md:text-left order-3 md:order-1">
               <p className="text-blue-500 font-semibold mb-2">
                 Feature No.{activeIndex + 1}
@@ -170,7 +170,7 @@ export default function FeatureShowcase() {
               </div>
             </div>
 
-            {/* --- Center Column (iPhone) --- */}
+            {/* Center Column */}
             <div className="md:col-span-6 flex justify-center order-1 md:order-2">
               <div className="w-56 h-[450px] sm:w-64 sm:h-[512px] bg-gray-800 rounded-[40px] border-[10px] border-gray-800 shadow-2xl relative overflow-hidden flex-shrink-0">
                 <div className="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-6 bg-gray-800 rounded-b-xl z-10"></div>
@@ -181,7 +181,7 @@ export default function FeatureShowcase() {
               </div>
             </div>
 
-            {/* --- Right Column: Feature List --- */}
+            {/* Right Column */}
             <div className="md:col-span-3 order-2 md:order-3">
               <div className="flex justify-center items-center space-x-3 md:hidden">
                 {featuresData.map((_, index) => (
